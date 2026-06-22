@@ -1,0 +1,74 @@
+[
+  {
+    "id": "evt-001",
+    "title": "Dubai Tech Meetup",
+    "category": "Tech",
+    "date": "2026-09-15T18:00:00Z",
+    "location": "Dubai Internet City",
+    "attendeeCount": 142,
+    "hostName": "GDG Dubai",
+    "imageUrl": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800",
+    "latitude": 25.0953,
+    "longitude": 55.156
+  },
+  {
+    "id": "evt-002",
+    "title": "Sunset Jazz on the Marina",
+    "category": "Music",
+    "date": "2026-08-20T19:30:00Z",
+    "location": "Dubai Marina Walk",
+    "attendeeCount": 86,
+    "hostName": "Marina Live",
+    "imageUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800",
+    "latitude": 25.0805,
+    "longitude": 55.1403
+  },
+  {
+    "id": "evt-003",
+    "title": "Community Football Cup",
+    "category": "Sports",
+    "date": "2026-07-12T08:00:00Z",
+    "location": "Al Wasl Sports Club",
+    "attendeeCount": 210,
+    "hostName": "Dubai Sports League",
+    "imageUrl": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=800",
+    "latitude": 25.2285,
+    "longitude": 55.3273
+  },
+  {
+    "id": "evt-004",
+    "title": "Street Food Festival",
+    "category": "Food",
+    "date": "2026-10-05T12:00:00Z",
+    "location": "JBR The Walk",
+    "attendeeCount": 320,
+    "hostName": "Taste Dubai",
+    "imageUrl": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800",
+    "latitude": 25.0782,
+    "longitude": 55.1334
+  },
+  {
+    "id": "evt-005",
+    "title": "Neighborhood Networking Night",
+    "category": "Other",
+    "date": "2026-06-28T17:00:00Z",
+    "location": "Downtown Community Hub",
+    "attendeeCount": 54,
+    "hostName": "Community Connect",
+    "imageUrl": "https://images.unsplash.com/photo-1511578314322-379afb476865?w=800",
+    "latitude": 25.1972,
+    "longitude": 55.2744
+  },
+  {
+    "id": "evt-006",
+    "title": "AI & Mobile Dev Workshop",
+    "category": "Tech",
+    "date": "2026-11-08T10:00:00Z",
+    "location": "DIFC Innovation Centre",
+    "attendeeCount": 95,
+    "hostName": "Dev Community DXB",
+    "imageUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800",
+    "latitude": 25.21,
+    "longitude": 55.2796
+  }
+]
