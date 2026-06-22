@@ -125,8 +125,6 @@ src/
   config/                     # API configuration
   constants/                  # Storage keys
   storage/                    # AsyncStorage wrapper
-
-screenshots/                  # App screenshots (see below)
 ```
 
 ---
@@ -259,25 +257,6 @@ RSVP state uses a single context — any RSVP toggle re-renders all `useRSVP()` 
 | Caching          | In-memory event list         | SWR / React Query      | MVP scope; service contract supports pagination   |
 | Pagination       | Backend contract ready       | Infinite scroll UI     | Deferred; `pagination` available in `useEvents`   |
 | Image loading    | AppImage + ActivityIndicator | expo-image disk cache  | Sufficient for MVP; upgrade path clear            |
-
----
-
-## Screenshots
-
-> Add screenshots after running the app locally. Expected paths:
-
-| Screen       | Path                                                             |
-| ------------ | ---------------------------------------------------------------- |
-| Discover     | [`screenshots/discover.png`](./screenshots/discover.png)         |
-| Event Detail | [`screenshots/event-detail.png`](./screenshots/event-detail.png) |
-| My Events    | [`screenshots/my-events.png`](./screenshots/my-events.png)       |
-| Host Profile | [`screenshots/host.png`](./screenshots/host.png)                 |
-
-```bash
-# Capture screenshots after running the app:
-npm start
-# Then save simulator/device screenshots to screenshots/
-```
 
 ---
 
